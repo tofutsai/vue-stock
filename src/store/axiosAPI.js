@@ -4,11 +4,11 @@ import PG from "./plugin.js";
 var instance = axios.create({
   headers: {
     "Content-Type": "application/json; charset=utf-8",
-    Accept: "application/json",
+    Accept: "application/json"
   },
   url: "/",
   method: "post",
-  baseURL: 'http://tsaitofu-001-site1.gtempurl.com/',
+  baseURL: 'https://localhost:44396/',
   timeout: 180000,
 });
 //設置 request 的攔截器，放入兩個函式做為參數。

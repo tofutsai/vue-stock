@@ -1,3 +1,33 @@
-src/views/stockIndexBAK.vue
+# 1. 套件依賴目錄（體積龐大，透過 npm install 還原）
 node_modules/
-src/store/stockIndexBAK.js
+
+# 2. 打包編譯與測試產物
+dist/
+dist-ssr/
+coverage/
+*.local
+
+# 3. 本機環境變數與敏感設定（含 API Key、本機測試網址）
+.env.local
+.env.*.local
+
+# 4. 除錯與套件管理器日誌
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 5. 編輯器與 IDE 設定檔
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 6. 作業系統自動產生的隱藏檔
+.DS_Store
+Thumbs.db
