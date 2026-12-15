@@ -1,7 +1,7 @@
 import * as signalR from "@aspnet/signalr";
 
 const signal = new signalR.HubConnectionBuilder()
-  .withUrl("http://tsaitofu-001-site1.gtempurl.com/chatHub").configureLogging(signalR.LogLevel.Debug)
+  .withUrl("https://localhost:44396/chatHub/").configureLogging(signalR.LogLevel.Debug)
   .build();
 
 export default{
